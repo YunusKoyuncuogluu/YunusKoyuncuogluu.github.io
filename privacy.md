@@ -1,9 +1,9 @@
-# Block Jam — Privacy Policy
+# Kubbo — Privacy Policy
 
-**Last updated:** 23 November 2026  
+**Last updated:** 16 December 2026  
 **Developer:** Yumoji Games Studio  
 **Contact:** yunuskoyuncuogluu@gmail.com  
-**App:** Block Jam: Color Match Puzzle (`com.yumojigames.blockjam`)
+**App:** Kubbo: Block Escape Puzzle (`com.yumojigames.blockjam`)
 
 ## What we collect
 - **Game progress** (level, coins, lives, boosters, settings) stored on your device.

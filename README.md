@@ -1,4 +1,4 @@
-# Block Jam: Color Match Puzzle
+# Kubbo: Block Escape Puzzle
 
 A relaxing puzzle game. Slide colorful blocks out of the board through the gates that match their color.
 
